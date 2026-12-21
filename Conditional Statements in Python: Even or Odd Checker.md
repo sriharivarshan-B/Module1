@@ -12,7 +12,50 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```
+a = int(input("Enter a number: "))
 
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
 ## Output
-
+```
+Enter a number: 4
+EVEN
+Enter a number: 7
+ODD
+```
 ## Result
+Here is the Python program following your algorithm, along with sample output and a result section you can add to your Markdown file:
+
+### Program
+
+```python
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+
+```
+
+### Output
+
+```text
+Enter a number: 4
+EVEN
+
+```
+
+```text
+Enter a number: 7
+ODD
+
+```
+
+### Result
+
+Thus, the Python program to check whether a given number is **even** or **odd** using `if...else` statements has been written and executed successfully.
