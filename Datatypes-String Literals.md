@@ -9,7 +9,35 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+```
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+```
 
 ## Output
-
+```
+Enter a string: Apollo 11
+Apollo 11
+```
 ## Result
+Here is the Python program following the algorithm on your page, along with sample output and a result section you can add to your Markdown file:
+
+### Program
+
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+
+```
+
+### Output
+
+```text
+Enter a string: Apollo 11
+Apollo 11
+
+```
+
+### Result
+
+Thus, the Python program to read a string from the user and then print it has been written and executed successfully.
